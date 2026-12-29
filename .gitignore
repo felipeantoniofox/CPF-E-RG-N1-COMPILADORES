@@ -1,0 +1,11 @@
+# Arquivos compilados
+*.class
+*.jar
+out/
+
+# IDEs e sistema
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
